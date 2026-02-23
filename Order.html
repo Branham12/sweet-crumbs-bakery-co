@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sweet Crumbs Bakery - Order Online</title>
+</head>
+<body>
+
+<header>
+    <h1>Sweet Crumbs Bakery</h1>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="menu.html">Menu</a> |
+        <a href="order.html">Order Online</a> |
+        <a href="about.html">About & Contact</a>
+    </nav>
+</header>
+
+<hr>
+
+<h2>Order Online</h2>
+
+<form>
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone"><br><br>
+
+    <label for="item">Select Item:</label><br>
+    <select id="item" name="item">
+        <option value="sourdough">Sourdough Bread</option>
+        <option value="croissant">Chocolate Croissant</option>
+        <option value="cake">Chocolate Cake Slice</option>
+        <option value="muffin">Pumpkin Muffin</option>
+    </select><br><br>
+
+    <label for="quantity">Quantity:</label><br>
+    <input type="number" id="quantity" name="quantity" min="1"><br><br>
+
+    <label for="pickup">Pickup Date:</label><br>
+    <input type="date" id="pickup" name="pickup"><br><br>
+
+    <label for="time">Pickup Time:</label><br>
+    <input type="time" id="time" name="time"><br><br>
+
+    <label for="instructions">Special Instructions:</label><br>
+    <textarea id="instructions" name="instructions" rows="4" cols="30"></textarea><br><br>
+
+    <button type="submit">Submit Order</button>
+</form>
+
+<footer>
+    <hr>
+    <p>We will contact you to confirm your order.</p>
+</footer>
+
+</body>
+</html>
